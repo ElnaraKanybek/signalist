@@ -1,17 +1,22 @@
 # Signalist 📈
  
 By [Elnara Kanybek](https://github.com/ElnaraKanybek)
- 
-A stock market toolkit — sign up, personalize your investing profile, and get AI-powered market news summaries delivered straight to your inbox.
+
+A stock market toolkit for new investors who want to keep up with the market without reading the news all day. Sign up, set your investing profile, and get AI-written market news summaries in your inbox every morning.
  
 🔗 **[Live Demo](https://signalist-stock-tracker-app-gamma.vercel.app/)** — try it yourself
  
 ## Overview
- 
+- [Why I Built This](#why-i-built-this)
 - [Core Functionality](#core-functionality)
 - [Tech Stack](#️-tech-stack)
 - [Walkthrough](#️-walkthrough)
 - [Credits](#credits)
+- 
+## Why I Built This
+
+I got into investing and found it overwhelming to keep up with market news every day. I wanted one place to look up stocks, see the charts, and get a short summary of what happened in the market, sent straight to my inbox.
+
 ## Core Functionality
  
 - **Authentication** — email/password sign-up and sign-in powered by Better Auth, backed by MongoDB
